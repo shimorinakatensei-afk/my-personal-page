@@ -1,0 +1,126 @@
+#p1 {
+    font-family: 'Arial', sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    color: #333;
+    text-align: center;
+    margin: 20px auto 10px auto;
+}
+
+hr {
+    width: 60%;
+    margin: 10px auto 30px auto;
+    border: none;
+    border-top: 2px solid #4a76ff;
+}
+
+h2 {
+    font-family: Arial, sans-serif;
+    font-size: 25px;
+    font-weight: 600;
+    color: #333;
+    width: 70%;
+    margin: 20px auto;
+    line-height: 1.5;
+}
+
+hr {
+    width: 70%;
+    margin: 15px auto 25px auto;
+    border: none;
+    border-top: 2px solid #dcdcdc;
+}
+
+h4, p {
+    width: 70%;
+    margin: 10px auto;
+    font-family: Arial, sans-serif;
+    color: #444;
+}
+
+ul {
+    width: 50%;
+    margin: 30px auto;
+    padding: 20px 30px;
+    background: white;
+    border-radius: 12px;
+    list-style: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    font-family: Arial, sans-serif;
+}
+
+ul li {
+    padding: 10px 5px;
+    font-size: 20px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+ul li:last-child {
+    border-bottom: none;
+}
+
+ul li:hover {
+    background: #f7f9ff;
+    cursor: default;
+}
+
+
+table {
+    width: 70%;
+    margin: auto;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+th {
+    background-color: #4a76ff;
+    color: white;
+    padding: 15px;
+    font-size: 18px;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #eaeaea;
+    text-align: center;
+    font-size: 15px;
+}
+
+tr:nth-child(even) {
+    background-color: #f7f9ff;
+}
+
+tr:hover {
+    background-color: #eef3ff;
+    transition: 0.2s;
+}
+
+#01 {
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    text-align: center;
+    color: #333;
+    margin: 20px auto 10px auto;
+}
+
+button {
+    display: block;
+    margin: 10px auto 30px auto;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
+    background-color: #4a76ff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #3366cc;
+}
